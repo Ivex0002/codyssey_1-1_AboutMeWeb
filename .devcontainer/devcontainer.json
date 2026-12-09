@@ -1,0 +1,11 @@
+{
+  "name": "Vite React TypeScript",
+  "build": {
+    "dockerfile": "../docker/Dockerfile",
+    "context": ".."
+  },
+  "workspaceFolder": "/workspace",
+  "forwardPorts": [5173],
+  "remoteUser": "node",
+  "postCreateCommand": "npm ci"
+}
