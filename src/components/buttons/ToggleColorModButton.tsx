@@ -1,7 +1,7 @@
-import { useThemeStore } from "../../store/StoreColorMod";
+import { StoreColorMode } from "../../store/StoreColorMode";
 
 export function ToggleColorModButton() {
-  const { colorMode, toggleColorMode } = useThemeStore();
+  const { colorMode, toggleColorMode } = StoreColorMode();
 
   return (
     <button type="button" onClick={toggleColorMode}>

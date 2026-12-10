@@ -1,11 +1,11 @@
 import "./App.css";
+import { Init } from "./init/Init";
 
-function App() {
+export function App() {
   return (
     <>
+      <Init />
       <div></div>
     </>
   );
 }
-
-export default App;

@@ -15,7 +15,7 @@ const applyThemeToDOM = (mode: ColorMode) => {
   }
 };
 
-export const useThemeStore = create<ThemeState>()(
+export const StoreColorMode = create<ThemeState>()(
   persist(
     (set, get) => ({
       colorMode: "light",
