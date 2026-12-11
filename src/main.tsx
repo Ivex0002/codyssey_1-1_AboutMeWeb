@@ -5,3 +5,32 @@ import { App } from "./App.tsx";
 createRoot(document.getElementById("root")!).render(<App />);
 
 // npm i react-router-dom zustand axios @tailwindcss/vite tailwindcss lucide-react framer-motion
+
+// todo
+
+// Projects
+// 부드러운 스크롤
+// 스크롤 애니메이션
+// 스크롤 탑 버튼
+
+// 폼 UX
+// Contact 섹션에 문의 폼이 존재한다. (이름, 이메일, 메시지) => footer 에서 같이 처리? 아니면 contact 새로?
+// 필수값 검증이 존재한다. (빈 필드 제출 불가)
+// 이메일 형식 검증이 존재한다.
+// 에러 메시지가 입력 필드 근처에 표시된다.
+// 제출 시 event.preventDefault()로 기본 동작을 방지하고, 성공 메시지를 표시한다.
+
+// 보너스 과제
+
+// 프로젝트 필터링
+// GitHub 프로젝트를 언어별로 필터링하는 버튼을 만든다.
+// array.filter() 활용
+
+// 타이핑 효과
+// Hero 섹션에 타자기처럼 한 글자씩 나타나는 효과를 구현한다.
+
+// 폼 실제 전송
+// Formspree 또는 EmailJS를 연동하여 실제 이메일을 전송한다.
+
+// 시스템 다크 모드 감지
+// prefers-color-scheme 미디어 쿼리로 시스템 설정을 감지한다.
