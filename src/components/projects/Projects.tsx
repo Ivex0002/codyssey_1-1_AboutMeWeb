@@ -1,6 +1,7 @@
-import { StoreMyGitRepo } from "../store/StoreMyGitRepo";
-import StateView from "./common/StateView";
+import { StoreMyGitRepo } from "../../store/StoreMyGitRepo";
+import StateView from "../common/StateView";
 
+// 부드러운 스크롤
 export function Projects() {
   const { isLoading, error, repoData, fetchRepoData } = StoreMyGitRepo();
 
