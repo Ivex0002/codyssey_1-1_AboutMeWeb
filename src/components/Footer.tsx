@@ -1,3 +1,40 @@
 export function Footer() {
-  return <></>;
+  return (
+    <footer className="border-t border-gray-200 px-6 py-12 dark:border-gray-800">
+      <div className="mx-auto max-w-4xl space-y-8">
+        {/* Contact */}
+        <section id="contact" className="space-y-3">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
+            함께 이야기해요.
+          </h2>
+
+          <p className="text-sm text-gray-600 dark:text-gray-400">
+            프로젝트나 개발 관련 문의는 아래 연락처를 이용해 주세요.
+          </p>
+
+          <div className="flex flex-wrap gap-4 text-sm">
+            <a
+              href="mailto:your-email@example.com"
+              className="text-violet-600 hover:underline dark:text-violet-400"
+            >
+              Email
+            </a>
+            <a
+              href="https://github.com/Ivex0002"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-violet-600 hover:underline dark:text-violet-400"
+            >
+              GitHub
+            </a>
+          </div>
+        </section>
+
+        {/* Copyright */}
+        <div className="border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
+          © {new Date().getFullYear()} Ivex. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  );
 }
