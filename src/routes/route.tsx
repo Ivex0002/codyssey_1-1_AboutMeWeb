@@ -12,7 +12,7 @@ export interface RouteConfig {
   component: ComponentType;
 }
 
-export const route: RouteConfig[] = [
+export const routes: RouteConfig[] = [
   { name: "Home", path: "/", component: Home },
   { name: "About", path: "/about", component: About },
   { name: "Contact", path: "/contact", component: Contact },

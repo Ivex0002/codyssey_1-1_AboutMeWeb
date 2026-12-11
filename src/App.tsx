@@ -2,7 +2,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import "./App.css";
 import { Init } from "./init/Init";
 import { MainLayout } from "./components/MainLayout";
-import { route } from "./routes/route";
+import { routes } from "./routes/route";
 
 export function App() {
   return (
@@ -11,7 +11,7 @@ export function App() {
       <BrowserRouter>
         <Routes>
           <Route element={<MainLayout />}>
-            {route.map(({ path, component: Component }) => (
+            {routes.map(({ path, component: Component }) => (
               <Route key={path} path={path} element={<Component />} />
             ))}
           </Route>
