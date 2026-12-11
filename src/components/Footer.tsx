@@ -14,7 +14,7 @@ export function Footer() {
 
           <div className="flex flex-wrap gap-4 text-sm">
             <a
-              href="mailto:your-email@example.com"
+              href="mailto:garam199803@gmail.com"
               className="text-violet-600 hover:underline dark:text-violet-400"
             >
               Email
@@ -32,7 +32,7 @@ export function Footer() {
 
         {/* Copyright */}
         <div className="border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
-          © {new Date().getFullYear()} Ivex. All rights reserved.
+          © {new Date().getFullYear()} Ivex0002. All rights reserved.
         </div>
       </div>
     </footer>
