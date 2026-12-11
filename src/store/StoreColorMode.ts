@@ -21,9 +21,7 @@ export const StoreColorMode = create<ThemeState>()(
       colorMode: "light",
 
       toggleColorMode: () => {
-        const nextMode = get().colorMode === "light" ? "dark" : "light";
-        applyThemeToDOM(nextMode);
-        set({ colorMode: nextMode });
+        get().setColorMode(get().colorMode === "light" ? "dark" : "light");
       },
 
       setColorMode: (mode) => {
