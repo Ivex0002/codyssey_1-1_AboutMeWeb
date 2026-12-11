@@ -14,7 +14,7 @@ export interface RouteConfig {
 export const routes: RouteConfig[] = [
   { name: "Hero", path: "/hero", component: Hero },
   { name: "About", path: "/about", component: About },
-  { name: "Contact", path: "/contact", component: Contact },
-  { name: "Projects", path: "/projects", component: Projects },
   { name: "Skills", path: "/skills", component: Skills },
+  { name: "Projects", path: "/projects", component: Projects },
+  { name: "Contact", path: "/contact", component: Contact },
 ];
