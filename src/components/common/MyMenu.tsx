@@ -17,7 +17,7 @@ interface _MenuItem {
 
 function MenuItem({ name, path }: _MenuItem) {
   return (
-    <a href={path} className="block rounded-lg px-4 py-2 hover:bg-gray-100">
+    <a href={path} className="my-menu-item">
       {name}
     </a>
   );

@@ -1,6 +1,6 @@
 export function Footer() {
   return (
-    <footer className="border-t border-gray-200 px-6 py-12 dark:border-gray-800">
+    <footer className="px-6 py-12 dark:border-gray-800">
       <div className="mx-auto max-w-4xl space-y-8">
         {/* Contact */}
         <section id="contact" className="space-y-3">
@@ -31,7 +31,7 @@ export function Footer() {
         </section>
 
         {/* Copyright */}
-        <div className="border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-gray-800 dark:text-gray-400">
+        <div className="border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-gray-300 dark:text-gray-400">
           © {new Date().getFullYear()} Ivex0002. All rights reserved.
         </div>
       </div>

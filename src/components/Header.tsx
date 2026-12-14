@@ -19,7 +19,9 @@ export function Header() {
           >
             <GitIcon />
             <Logo />
-            <span className="text-2xl font-bold mb-1.5 mx-3">garam_kim</span>
+            <span className="text-2xl font-bold mb-1.5 mx-3 text-black">
+              garam_kim
+            </span>
           </a>
         </FloatingBox>
       </div>

@@ -2,7 +2,7 @@ import { Outlet } from "react-router-dom";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { Background } from "./Background";
-import { WhiteRoundBox } from "./WhiteRoundBox";
+import { WhiteRoundBox } from "./RoundBox";
 import { SmoothScroll } from "./common/SmoothScroll";
 
 export function MainLayout() {
