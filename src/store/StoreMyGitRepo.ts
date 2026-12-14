@@ -6,15 +6,17 @@ interface MyGitRepo {
   repoData: GitRepoItem[];
   isLoading: boolean;
   error: string | null;
-  fetchRepoData: (username: string) => Promise<void>;
+  totalPages: number;
+  fetchRepoData: (username: string, page: number) => Promise<void>;
 }
 
 export const StoreMyGitRepo = create<MyGitRepo>((set) => ({
   repoData: [],
   isLoading: false,
   error: null,
+  totalPages: 1,
 
-  fetchRepoData: async (username) => {
+  fetchRepoData: async (username, page = 1) => {
     set({ isLoading: true, error: null });
 
     try {
@@ -24,10 +26,19 @@ export const StoreMyGitRepo = create<MyGitRepo>((set) => ({
           params: {
             sort: "updated",
             per_page: 15,
+            page: page,
           },
         },
       );
-      set({ repoData: response.data, isLoading: false });
+      const link = response.headers["link"];
+      const lastPage = link?.match(/[?&]page=(\d+)>;\s*rel="last"/);
+      const totalPages = Number(lastPage?.[1] ?? page);
+
+      set({
+        repoData: response.data,
+        totalPages,
+        isLoading: false,
+      });
     } catch (err) {
       set({
         error: `저장소 목록을 불러오는 데 실패했습니다:${err}`,
