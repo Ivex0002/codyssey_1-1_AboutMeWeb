@@ -4,6 +4,7 @@ import StateView from "../common/StateView";
 import { PageButton } from "../buttons/PageButton";
 import { useSearchParams } from "react-router-dom";
 
+const LANG = ["ts", "js"];
 export function Projects() {
   const { isLoading, error, repoData, fetchRepoData } = StoreMyGitRepo();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -56,8 +57,13 @@ export function Projects() {
               {repo.description ?? "설명이 없습니다."}
             </p>
 
+            <span className="flex items-center justify-between mb-2 gap-2 text-xs text-gray-500 dark:text-gray-400">
+              languages : {repo.language}
+            </span>
+
             <div className="flex items-center justify-between gap-2 text-xs text-gray-500 dark:text-gray-400">
               <time dateTime={repo.updated_at}>
+                updated_at :{" "}
                 {new Date(repo.updated_at).toLocaleDateString("ko-KR")}
               </time>
 
