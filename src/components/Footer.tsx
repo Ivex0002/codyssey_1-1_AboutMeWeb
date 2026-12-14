@@ -14,7 +14,7 @@ export function Footer() {
 
           <div className="flex flex-wrap gap-4 text-sm">
             <a
-              href="mailto:garam199803@gmail.com"
+              href="/contact"
               className="text-violet-600 hover:underline dark:text-violet-400"
             >
               Email

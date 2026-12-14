@@ -23,8 +23,9 @@ createRoot(document.getElementById("root")!).render(<App />);
 // 네비게이션 스타일 변경
 // 스크롤 60px 이상에서 네비게이션 배경색이 변경된다. (기준값은 자유 변경 가능하나 README에 명시)
 
-// footer email 적절히 수정
+// footer email 적절히 수정 v
 // 현재는 a태그로 설정되어 있음
+// => contact 컴포넌트로 이동
 
 // 보너스 과제
 
