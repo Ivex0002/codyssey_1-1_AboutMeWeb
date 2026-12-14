@@ -3,13 +3,14 @@ import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { Background } from "./Background";
 import { WhiteRoundBox } from "./WhiteRoundBox";
+import { SmoothScroll } from "./common/SmoothScroll";
 
 export function MainLayout() {
   return (
     <div className="fixed inset-0 isolate">
       <Background />
 
-      <div className="relative h-full overflow-x-hidden overflow-y-auto scrollbar-transparent">
+      <SmoothScroll className="relative h-full scrollbar-transparent">
         <div className="flex flex-col w-full min-w-[1600px] px-50 pb-4">
           <Header />
 
@@ -19,7 +20,7 @@ export function MainLayout() {
 
           <Footer />
         </div>
-      </div>
+      </SmoothScroll>
     </div>
   );
 }

@@ -17,7 +17,7 @@ export function HamburgerButton() {
       </button>
 
       {isOpen && (
-        <div className="absolute right-0 top-full z-50 mt-2 w-48 rounded-xl border bg-white p-2 shadow-lg">
+        <div className="absolute right-15 top-full z-50 mt-2 w-48 rounded-xl border bg-white p-2 shadow-lg">
           <ToggleColorModButton />
           <MyMenu />
         </div>
