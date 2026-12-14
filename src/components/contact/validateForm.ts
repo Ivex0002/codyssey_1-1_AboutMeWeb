@@ -1,8 +1,6 @@
-import type { FormData } from "./Contact";
+import type { FormErrors, MyFormData } from "../../type/Form";
 
-export type FormErrors = Partial<Record<keyof FormData, string>>;
-
-export function validateForm(data: FormData): FormErrors {
+export function validateForm(data: MyFormData): FormErrors {
   const errors: FormErrors = {};
 
   if (!data.name.trim()) {

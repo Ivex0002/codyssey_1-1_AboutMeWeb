@@ -1,15 +1,10 @@
-import { validateForm, type FormErrors } from "./validateForm";
+import { validateForm } from "./validateForm";
 import { useState, type ChangeEvent, type SyntheticEvent } from "react";
 import emailjs from "@emailjs/browser";
 import { EMAILJS_CONFIG } from "./emailjs";
+import type { FormErrors, MyFormData } from "../../type/Form";
 
-export type FormData = {
-  name: string;
-  email: string;
-  message: string;
-};
-
-const INITIAL_FORM: FormData = {
+const INITIAL_FORM: MyFormData = {
   name: "",
   email: "",
   message: "",
@@ -18,7 +13,7 @@ const INITIAL_FORM: FormData = {
 const { SERVICE_ID, TEMPLATE_ID, PUBLIC_KEY } = EMAILJS_CONFIG;
 
 export function Contact() {
-  const [form, setForm] = useState<FormData>(INITIAL_FORM);
+  const [form, setForm] = useState<MyFormData>(INITIAL_FORM);
   const [errors, setErrors] = useState<FormErrors>({});
   const [isLoading, setIsLoading] = useState(false);
   const [success, setSuccess] = useState(false);
@@ -28,7 +23,7 @@ export function Contact() {
     event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) {
     const { name, value } = event.target;
-    const field = name as keyof FormData;
+    const field = name as keyof MyFormData;
 
     setForm((prev) => ({ ...prev, [field]: value }));
 

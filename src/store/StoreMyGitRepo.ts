@@ -1,16 +1,9 @@
 import { create } from "zustand";
 import axios from "axios";
+import type { GitRepoItem } from "../type/GitRepoItem";
 
-export interface RepoItem {
-  id: number;
-  name: string;
-  description: string | null;
-  html_url: string;
-  stargazers_count: number;
-  updated_at: string;
-}
 interface MyGitRepo {
-  repoData: RepoItem[];
+  repoData: GitRepoItem[];
   isLoading: boolean;
   error: string | null;
   fetchRepoData: (username: string) => Promise<void>;
@@ -25,7 +18,7 @@ export const StoreMyGitRepo = create<MyGitRepo>((set) => ({
     set({ isLoading: true, error: null });
 
     try {
-      const response = await axios.get<RepoItem[]>(
+      const response = await axios.get<GitRepoItem[]>(
         `https://api.github.com/users/${username}/repos`,
         {
           params: {
