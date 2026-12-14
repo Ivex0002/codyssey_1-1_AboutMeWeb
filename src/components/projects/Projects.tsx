@@ -4,7 +4,10 @@ import StateView from "../common/StateView";
 import { PageButton } from "../buttons/PageButton";
 import { useSearchParams } from "react-router-dom";
 
-const LANG = ["ts", "js"];
+// todo : 언어별 필터링
+// git api 자체에서 언어별로 노나 주는게 없음
+// 요청 자체에서 분류하면 응답 데이터 구조가 달라짐
+// 따라서 간단하게 해당하는 언어만 시각적으로 강조시키는걸로 구현
 export function Projects() {
   const { isLoading, error, repoData, fetchRepoData } = StoreMyGitRepo();
   const [searchParams, setSearchParams] = useSearchParams();
