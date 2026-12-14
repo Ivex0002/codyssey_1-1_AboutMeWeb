@@ -10,7 +10,7 @@ export function SmoothScroll({
   return (
     <motion.div
       {...props}
-      className={`overflow-y-auto overflow-x-hidden scroll-smooth ${className}`}
+      className={`overflow-y-auto overflow-x-auto scroll-smooth ${className}`}
     >
       {children}
     </motion.div>

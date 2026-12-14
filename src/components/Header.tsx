@@ -4,11 +4,11 @@ import { HamburgerButton } from "./buttons/HamburgerButton";
 
 export function Header() {
   return (
-    <div className="h-25 flex justify-center items-center bg-transparent w-full px-8 py-4">
+    <div className="h-30 sm:h-25 flex justify-center items-center bg-transparent w-full px-8 py-4">
       <div className="absolute left-4 sm:left-8">
         <HamburgerButton />
       </div>
-      <div className="flex items-center gap-3 sm:gap-8">
+      <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-8">
         <Title />
         <FloatingBox onlyActiveHover={true}>
           <a
@@ -44,5 +44,5 @@ function GitIcon() {
   );
 }
 function Title() {
-  return <span className="text-6xl font-bold">1-1_AboutMeWeb</span>;
+  return <span className="text-3xl sm:text-6xl font-bold">AboutMe</span>;
 }
