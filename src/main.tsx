@@ -13,12 +13,18 @@ createRoot(document.getElementById("root")!).render(<App />);
 // 스크롤 애니메이션 v
 // 스크롤 탑 버튼 v
 
-// 폼 UX
-// Contact 섹션에 문의 폼이 존재한다. (이름, 이메일, 메시지) => footer 에서 같이 처리? 아니면 contact 새로?
+// 폼 UX v
+// Contact 섹션에 문의 폼이 존재한다. (이름, 이메일, 메시지)
 // 필수값 검증이 존재한다. (빈 필드 제출 불가)
 // 이메일 형식 검증이 존재한다.
 // 에러 메시지가 입력 필드 근처에 표시된다.
 // 제출 시 event.preventDefault()로 기본 동작을 방지하고, 성공 메시지를 표시한다.
+
+// 네비게이션 스타일 변경
+// 스크롤 60px 이상에서 네비게이션 배경색이 변경된다. (기준값은 자유 변경 가능하나 README에 명시)
+
+// footer email 적절히 수정
+// 현재는 a태그로 설정되어 있음
 
 // 보너스 과제
 
@@ -29,7 +35,7 @@ createRoot(document.getElementById("root")!).render(<App />);
 // 타이핑 효과
 // Hero 섹션에 타자기처럼 한 글자씩 나타나는 효과를 구현한다.
 
-// 폼 실제 전송
+// 폼 실제 전송 v
 // Formspree 또는 EmailJS를 연동하여 실제 이메일을 전송한다.
 
 // 시스템 다크 모드 감지
