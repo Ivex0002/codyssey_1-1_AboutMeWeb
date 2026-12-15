@@ -54,6 +54,33 @@ GitHub Pages로 배포되어 외부에서 접속 가능한 URL이 존재한다.
 
 [GitHub actions](.github/workflows/deploy.yml)
 
+- 베이스 주소 설정
+
+[vite.config.ts](vite.config.ts)
+
+```
+// 저장소 이름
+// "/~~/"
+base: "/codyssey_1-1_AboutMeWeb/",
+```
+
+[app.tsx](src/App.tsx)
+
+```
+// 저장소 이름을 기준으로 github page가 배포되기 때문에 basename 필수
+<BrowserRouter basename="/codyssey_1-1_AboutMeWeb">
+```
+
+- 베이스 주소 반영한 실제 사용부
+
+[네비게이션 이동 컴포넌트](src/components/common/MyMenu.tsx)
+
+```
+import { Link } from "react-router-dom";
+// <a/> 태그는 base 주소 미적용 >> <Link/> 태그로 교체
+<Link to={path} className="my-menu-item" onClick={() => onClick?.()}>
+```
+
 # 보너스 과제
 
 ### 1. 프로젝트 필터링
