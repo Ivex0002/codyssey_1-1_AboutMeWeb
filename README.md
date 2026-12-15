@@ -50,6 +50,10 @@ GitHub API에서 본인의 저장소 목록을 가져와 Projects 섹션에 동�
 ### 6. 배포
 GitHub Pages로 배포되어 외부에서 접속 가능한 URL이 존재한다.
 
+[배포 주소](https://ivex0002.github.io/codyssey_1-1_AboutMeWeb)
+
+[GitHub actions](.github/workflows/deploy.yml)
+
 # 보너스 과제
 
 ### 1. 프로젝트 필터링
