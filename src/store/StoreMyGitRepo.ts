@@ -4,6 +4,7 @@ import type { GitRepoItem } from "../type/GitRepoItem";
 
 interface MyGitRepo {
   repoData: GitRepoItem[];
+  currentPageLangs: string[];
   isLoading: boolean;
   error: string | null;
   totalPages: number;
@@ -12,6 +13,7 @@ interface MyGitRepo {
 
 export const StoreMyGitRepo = create<MyGitRepo>((set) => ({
   repoData: [],
+  currentPageLangs: [],
   isLoading: false,
   error: null,
   totalPages: 1,
@@ -30,6 +32,15 @@ export const StoreMyGitRepo = create<MyGitRepo>((set) => ({
           },
         },
       );
+
+      const languages = [
+        ...new Set(
+          response.data
+            .map((repo) => repo.language)
+            .filter((language): language is string => language !== null),
+        ),
+      ].sort();
+
       const link = response.headers["link"];
       const lastPage = link?.match(/[?&]page=(\d+)>;\s*rel="last"/);
       const totalPages = Number(lastPage?.[1] ?? page);
@@ -38,6 +49,7 @@ export const StoreMyGitRepo = create<MyGitRepo>((set) => ({
         repoData: response.data,
         totalPages,
         isLoading: false,
+        currentPageLangs: languages,
       });
     } catch (err) {
       set({
