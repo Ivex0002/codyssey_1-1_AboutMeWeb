@@ -38,7 +38,7 @@ export function HamburgerButton() {
       {isOpen && (
         <div className="absolute left-2 top-full z-1000 mt-2 w-48 rounded-xl border bg-white dark:bg-gray-900 p-2 shadow-lg">
           <ToggleColorModButton />
-          <MyMenu />
+          <MyMenu onNavigate={() => setIsOpen(false)} />
         </div>
       )}
     </div>
