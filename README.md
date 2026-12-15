@@ -5,13 +5,13 @@
 
 [프로젝트 컴포넌트](src/components/projects/Projects.tsx)
 
-```
+```tsx
 <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
 ```
 
 [헤더 컴포넌트](src/components/Header.tsx)
 
-```
+```tsx
 <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-8">
 ```
 
@@ -58,7 +58,7 @@ GitHub Pages로 배포되어 외부에서 접속 가능한 URL이 존재한다.
 
 [vite.config.ts](vite.config.ts)
 
-```
+```ts
 // 저장소 이름
 // "/~~/"
 base: "/codyssey_1-1_AboutMeWeb/",
@@ -66,7 +66,7 @@ base: "/codyssey_1-1_AboutMeWeb/",
 
 [app.tsx](src/App.tsx)
 
-```
+```tsx
 // 저장소 이름을 기준으로 github page가 배포되기 때문에 basename 필수
 <BrowserRouter basename="/codyssey_1-1_AboutMeWeb">
 ```
@@ -75,7 +75,7 @@ base: "/codyssey_1-1_AboutMeWeb/",
 
 [네비게이션 이동 컴포넌트](src/components/common/MyMenu.tsx)
 
-```
+```tsx
 import { Link } from "react-router-dom";
 // <a/> 태그는 base 주소 미적용 => <Link/> 태그로 교체
 <Link to={path} className="my-menu-item" onClick={() => onClick?.()}>
@@ -117,14 +117,14 @@ import { Link } from "react-router-dom";
 
 [색상모드 스토어](src/store/StoreColorMode.ts)
 
-```
+```ts
 function getSystemColorMode(): "light" | "dark" {
   return window.matchMedia("(prefers-color-scheme: dark)").matches
     ? "dark"
     : "light";
 }
 ```
-```
+```ts
 // 초기값 설정시 시스템 테마를 입력
 // 유효하지 않은 테마일땐 기본적으로 "light"
 colorMode: getSystemColorMode(),
