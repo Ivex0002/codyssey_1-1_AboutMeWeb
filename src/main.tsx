@@ -41,10 +41,10 @@ createRoot(document.getElementById("root")!).render(<App />);
 // 만약에 같다면 시각적 강조
 
 // 타이핑 효과 v
-// Hero 섹션에 타자기처럼 한 글자씩 나타나는 효과를 구현한다. v
+// Hero 섹션에 타자기처럼 한 글자씩 나타나는 효과를 구현한다
 
 // 폼 실제 전송 v
 // Formspree 또는 EmailJS를 연동하여 실제 이메일을 전송한다.
 
-// 시스템 다크 모드 감지
-// prefers-color-scheme 미디어 쿼리로 시스템 설정을 감지한다.
+// 시스템 다크 모드 감지 v
+// prefers-color-scheme 미디어 쿼리로 시스템 설정을 감지한다. v
