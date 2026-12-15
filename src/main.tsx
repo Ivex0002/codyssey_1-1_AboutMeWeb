@@ -40,8 +40,8 @@ createRoot(document.getElementById("root")!).render(<App />);
 // 선택된 언어와 레포의 언어가 같은지만 확인
 // 만약에 같다면 시각적 강조
 
-// 타이핑 효과
-// Hero 섹션에 타자기처럼 한 글자씩 나타나는 효과를 구현한다.
+// 타이핑 효과 v
+// Hero 섹션에 타자기처럼 한 글자씩 나타나는 효과를 구현한다. v
 
 // 폼 실제 전송 v
 // Formspree 또는 EmailJS를 연동하여 실제 이메일을 전송한다.
