@@ -5,6 +5,7 @@ import { defineConfig } from "vite";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: "codyssey_1-1_AboutMeWeb",
   server: {
     host: "0.0.0.0",
     watch: {
