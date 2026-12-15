@@ -77,7 +77,7 @@ base: "/codyssey_1-1_AboutMeWeb/",
 
 ```
 import { Link } from "react-router-dom";
-// <a/> 태그는 base 주소 미적용 >> <Link/> 태그로 교체
+// <a/> 태그는 base 주소 미적용 => <Link/> 태그로 교체
 <Link to={path} className="my-menu-item" onClick={() => onClick?.()}>
 ```
 
