@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { routes } from "../../routes/route";
 
 export function MyMenu() {
@@ -17,8 +18,8 @@ interface _MenuItem {
 
 function MenuItem({ name, path }: _MenuItem) {
   return (
-    <a href={path} className="my-menu-item">
+    <Link to={path} className="my-menu-item">
       {name}
-    </a>
+    </Link>
   );
 }

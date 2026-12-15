@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export function Footer() {
   return (
     <footer className="px-6 py-12 dark:border-gray-800">
@@ -13,20 +15,20 @@ export function Footer() {
           </p>
 
           <div className="flex flex-wrap gap-4 text-sm">
-            <a
-              href="/contact"
+            <Link
+              to="/contact"
               className="text-violet-600 hover:underline dark:text-violet-400"
             >
               Email
-            </a>
-            <a
-              href="https://github.com/Ivex0002"
+            </Link>
+            <Link
+              to="https://github.com/Ivex0002"
               target="_blank"
               rel="noopener noreferrer"
               className="text-violet-600 hover:underline dark:text-violet-400"
             >
               GitHub
-            </a>
+            </Link>
           </div>
         </section>
 
