@@ -1,30 +1,100 @@
-### 최종 결과물
-다음 조건을 만족하는 반응형 포트폴리오 웹사이트 1개를 완성한다.
+# 기본 과제
 
-1. 반응형 웹사이트
+### 1. 반응형 웹사이트
 모바일, 태블릿, 데스크톱 등 모든 환경에서 레이아웃이 최적화되어 보인다.
-> 동적 레이아웃 그거 쓰면 될듯
-Hero, About, Skills, Projects, Contact, Footer 섹션을 포함한다.
-> 각각 컴포넌트로 빼기
 
-2. 인터랙티브 UI
+[프로젝트 컴포넌트](src/components/projects/Projects.tsx)
+
+```
+<section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+```
+
+[헤더 컴포넌트](src/components/Header.tsx)
+
+```
+<div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-8">
+```
+
+### 2. 인터랙티브 UI
 다크 모드 토글, 햄버거 메뉴, 부드러운 스크롤, 스크롤 애니메이션 등 사용자와 상호작용하는 기능이 동작한다.
-> 다크 모드 전역 변수 : Zustand
-> 스크롤 + 스크롤 애니메이션 : 직접 구성 > 컴포넌트 하나로 정리 가능할듯
 
-폼 유효성 검사가 구현되어 있다.
-> 타입 검증? 클래스로 구성?
+|기능|컴포넌트|
+|---|---|
+| 다크모드 | [버튼](src/components/buttons/ToggleColorModButton.tsx) |
+| 햄버거 메뉴 | [버튼](src/components/buttons/HamburgerButton.tsx) |
+| 부드러운 스크롤 | [스크롤](src/components/common/SmoothScroll.tsx) |
+| 스크롤 애니메이션 | [탑 버튼](src/components/buttons/TopButton.tsx) |
 
-3. 외부 API 연동
+### 3. 연락 폼
+
+[Contact 컴포넌트](src/components/contact/Contact.tsx)
+
+[폼 유효성 검사 함수](src/components/contact/validateForm.ts)
+
+### 4. 외부 API 연동
 GitHub API에서 본인의 저장소 목록을 가져와 Projects 섹션에 동적으로 렌더링한다.
-> 제일 나중에
+
+[프로젝트 스토어](src/store/StoreMyGitRepo.ts)
+
+[프로젝트 컴포넌트](src/components/projects/Projects.tsx)
 
 로딩/에러/빈 상태가 UI로 표현된다.
-> !! 로딩/에러/없음 상태 먼저 구성 !!
 
-4. 상태 유지
+[상태 표시 컴포넌트](src/components/common/StateView.tsx)
+
+### 5. 상태 유지
 다크 모드 설정이 로컬스토리지에 저장되어, 새로고침 후에도 유지된다.
-> 쿠키 넣듯이 쓰면 될듯
 
-5. 배포
+[색상모드 스토어(zustand, persist)](src/store/StoreColorMode.ts)
+
+### 6. 배포
 GitHub Pages로 배포되어 외부에서 접속 가능한 URL이 존재한다.
+
+# 보너스 과제
+
+### 1. 프로젝트 필터링
+
+[프로젝트 컴포넌트](src/components/projects/Projects.tsx)
+
+[프로젝트 스토어](src/store/StoreMyGitRepo.ts)
+
+[언어 선택 드롭다운 컴포넌트](src/components/projects/LanguagesDropdown.tsx)
+
+스토어에서 요청 처리 및 변수 저장, 현재 선택 가능한 드롭다운 메뉴 배열 관리
+
+드롭다운에선 스토어의 `currentPageLangs` 참조
+
+선택된 언어의 프로젝트는 `Projects` 컴포넌트에서 시각적으로 강조 처리
+
+### 2. 타이핑 효과
+
+[Hero 컴포넌트](src/components/Hero.tsx)
+
+[타이핑 효과용 유틸 함수](src/components/common/useTypewriter.ts)
+
+`useState` 를 활용해 문자열에서 한 글자 씩 배출
+
+### 3. 폼 실제 전송
+
+[Contact 컴포넌트](src/components/contact/Contact.tsx)
+
+[emailjs 링크(로그인 필요)](https://dashboard.emailjs.com/admin)
+
+기본적으론 .env 파일 및 github secrets, actions 에 관리하는게 맞으나, 공용 pc를 사용하는 교육장 특성 상 불가피하게 `EMAILJS_CONFIG` 객체로 필수적인 키들을 저장함
+
+### 4. 시스템 다크 모드 감지
+
+[색상모드 스토어](src/store/StoreColorMode.ts)
+
+```
+function getSystemColorMode(): "light" | "dark" {
+  return window.matchMedia("(prefers-color-scheme: dark)").matches
+    ? "dark"
+    : "light";
+}
+```
+```
+// 초기값 설정시 시스템 테마를 입력
+// 유효하지 않은 테마일땐 기본적으로 "light"
+colorMode: getSystemColorMode(),
+```
