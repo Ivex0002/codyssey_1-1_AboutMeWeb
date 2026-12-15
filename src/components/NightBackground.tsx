@@ -1,28 +1,17 @@
 import { ViveStarryNight } from "vive-starry-night";
-import nightImg from "../asset/nignt.jpg";
 import type { StarConfig } from "vive-starry-night";
 
-export function Background() {
+export function NightBackground() {
   return (
-    <div className="fixed inset-0 -z-10 overflow-hidden">
-      <div className="relative w-full h-full">
-        <img
-          src={nightImg}
-          alt=""
-          className="absolute inset-0 w-full h-full object-contain scale-90"
-        />
-
-        <div className="absolute inset-x-0 top-0 bottom-1/4">
-          <ViveStarryNight
-            className="w-full h-full bg-transparent"
-            starConfigs={starConfigs}
-          />
-        </div>
-      </div>
-    </div>
+    <ViveStarryNight
+      className="w-full h-full"
+      style={{ backgroundColor: "transparent" }}
+      starConfigs={starConfigs}
+    />
   );
 }
-export const starConfigs: StarConfig[] = [
+
+const starConfigs: StarConfig[] = [
   {
     color: "#ffffff",
     density: 0.2,
@@ -53,6 +42,6 @@ export const starConfigs: StarConfig[] = [
     lifeCycle: { min: 10, max: 12 },
     size: { min: 4, max: 5 },
     twinkle: 1,
-    shape: { type: "star" },
+    shape: { type: "cross" },
   },
 ];
