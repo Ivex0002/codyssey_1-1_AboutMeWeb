@@ -8,5 +8,15 @@
   "workspaceFolder": "/workspace",
   "forwardPorts": [5173],
   "remoteUser": "node",
-  "postCreateCommand": "npm ci"
+  "postCreateCommand": "npm ci",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bradlc.vscode-tailwindcss",
+        "esbenp.prettier-vscode",
+        "ms-ceintl.vscode-language-pack-ko",
+        "therobertsmith.file-combine"
+      ]
+    }
+  }
 }

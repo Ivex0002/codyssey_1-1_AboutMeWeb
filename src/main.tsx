@@ -12,7 +12,7 @@ createRoot(document.getElementById("root")!).render(<App />);
 // 부드러운 스크롤 v
 // 스크롤 애니메이션 v
 // 스크롤 탑 버튼 v
-// 페이지네이션 추가
+// 페이지네이션 추가 v
 
 // 폼 UX v
 // Contact 섹션에 문의 폼이 존재한다. (이름, 이메일, 메시지)
