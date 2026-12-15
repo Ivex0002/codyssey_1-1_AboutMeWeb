@@ -5,7 +5,7 @@ import { routes } from "./routes/route";
 
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/codyssey_1-1_AboutMeWeb">
       <Routes>
         <Route element={<MainLayout />}>
           {routes.map(({ path, component: Component }) => (
