@@ -28,7 +28,7 @@ interface _MenuItem {
 
 function MenuItem({ name, path, onClick }: _MenuItem) {
   return (
-    <Link to={path} className="my-menu-item" onClick={onClick}>
+    <Link to={path} className="my-menu-item" onClick={() => onClick?.()}>
       {name}
     </Link>
   );
