@@ -103,6 +103,6 @@ function emphasizeSelectedLan(
 ): string {
   if (selectedLanguage.toLowerCase() === "all") return "";
   return selectedLanguage === target
-    ? "border-violet-400 bg-violet-50 shadow-md hover:bg-violet-100 dark:border-violet-500 dark:bg-violet-950/30 dark:hover:bg-violet-950"
+    ? "border-violet-800 bg-violet-50 drop-shadow-lg hover:bg-violet-100 dark:border-violet-500 dark:bg-violet-950/30 dark:hover:bg-violet-950"
     : "";
 }
